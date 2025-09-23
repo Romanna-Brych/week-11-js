@@ -16,13 +16,36 @@
 
     <main>
       <div class="container">
-        <h1 class="main-title">
-          <span class="main-title-gradient">Welcome</span> to page 3
-        </h1>
-        <load src="./partials/back-link.html" />
+        <div class="wrapper">
+          <!-- Форма пошуку -->
+          <form id="search-form" class="search-form">
+            <div class="form-group">
+              <label for="breed-input">Оберіть породу кота:</label>
+              <input
+                list="breeds-list"
+                id="breed-input"
+                class="input-field"
+                placeholder="Наприклад: Bengal"
+                autocomplete="off"
+              />
+              <datalist id="breeds-list"></datalist>
+            </div>
+
+            <button type="submit" class="btn">Знайти зображення</button>
+          </form>
+
+          <!-- Лоадер -->
+          <div id="loader" class="loader hidden">
+            <p>Завантаження...</p>
+          </div>
+        </div>
+
+        <!-- Контейнер для картки -->
+        <div id="cat-card" class="card-container"></div>
       </div>
     </main>
 
     <load src="./partials/footer.html" />
+    <script type="module" src="./page-3.js"></script>
   </body>
 </html>
